@@ -2,15 +2,15 @@
 
 **Engenheiro de Software · Web, mobile e inteligência artificial aplicada**
 
-Desenvolvo software desde 2017. Sou bacharel em Engenharia de Software pela UNIGRAN e atuo na construção de aplicações, integração de sistemas e automação de processos, do entendimento do problema à evolução da solução em produção.
+Desenvolvo software desde 2017. Sou bacharel em Engenharia de Software e atuo na construção de aplicações, integração de sistemas e automação de processos, do entendimento do problema à evolução da solução em produção.
 
 Minha trajetória passa por logística, saúde e seguros, telecomunicações, marketing e projetos de inovação. Tenho experiência com interfaces reativas, APIs REST, aplicações mobile, sistemas legados e soluções que conectam software, dados e hardware.
 
-[Maitan Software](https://maitansoftware.com.br) · [LinkedIn](https://www.linkedin.com/in/victormaitan/)
+[LinkedIn](https://www.linkedin.com/in/victormaitan/)
 
 ## Experiência profissional
 
-### Instituto Visão Solidária · Software Engineer
+### Software Engineer · Plataformas corporativas
 
 **Fevereiro de 2026 — atual**
 
@@ -18,7 +18,7 @@ Minha trajetória passa por logística, saúde e seguros, telecomunicações, ma
 - Construção de dashboards operacionais, aplicações de governança e automações de fluxos contratuais.
 - Aplicação de inteligência artificial e leitura de documentos para apoiar as operações e o atendimento das unidades.
 
-### Maitan Software & Consulting · Software Engineer
+### Software Engineer · Soluções sob medida
 
 **Setembro de 2022 — atual**
 
@@ -26,7 +26,7 @@ Minha trajetória passa por logística, saúde e seguros, telecomunicações, ma
 - Tradução de necessidades de negócio em requisitos, escopo técnico e arquitetura de software.
 - Desenvolvimento de automações e soluções com IA, acompanhando a construção e a evolução dos projetos.
 
-### Carvalima Transportes · Software Engineer
+### Software Engineer · Logística e transportes
 
 **Agosto de 2023 — fevereiro de 2026**
 
@@ -36,13 +36,13 @@ Minha trajetória passa por logística, saúde e seguros, telecomunicações, ma
 
 ### Experiências anteriores
 
-| Empresa / atuação | Período | Contribuição |
+| Área de atuação | Período | Contribuição |
 | --- | --- | --- |
-| **Roity — Marketing Empresarial** | Jan. — set. de 2023 | Aplicações web e soluções digitais em colaboração com equipes de design e marketing. |
-| **Xipp Seguros** | Jan. — set. de 2022 | Interfaces web e PWAs de gestão de benefícios e seguros, com Vue.js, Vuetify, APIs REST e Capacitor. |
-| **Before** | Mai. — dez. de 2021 | Desenvolvimento e manutenção de backoffice para operações da Vivo, evolução de sistemas legados e integração com APIs. |
+| **Marketing e soluções digitais** | Jan. — set. de 2023 | Aplicações web e soluções digitais em colaboração com equipes de design e marketing. |
+| **Saúde, benefícios e seguros** | Jan. — set. de 2022 | Interfaces web e PWAs de gestão de benefícios e seguros, com Vue.js, Vuetify, APIs REST e Capacitor. |
+| **Telecomunicações** | Mai. — dez. de 2021 | Desenvolvimento e manutenção de backoffice para operações nacionais de telecomunicações, evolução de sistemas legados e integração com APIs. |
 | **Freelance** | Ago. de 2020 — mai. de 2021 | Desenvolvimento de aplicativo de banco digital com Flutter/Dart e de aplicações web e PWAs com Vue.js, Quasar e Firebase. |
-| **UNIGRAN** | Nov. de 2017 — ago. de 2020 | Desenvolvimento e P&D em projetos de inovação: web, mobile, IoT, realidade virtual e fabricação digital. |
+| **Pesquisa, desenvolvimento e inovação** | Nov. de 2017 — ago. de 2020 | Desenvolvimento e P&D em projetos de inovação: web, mobile, IoT, realidade virtual e fabricação digital. |
 
 ## Como trabalho
 
@@ -69,7 +69,7 @@ Parte dos meus trabalhos está em repositórios privados. Estes são exemplos p�
 
 | Projeto | Proposta | Tecnologias |
 | --- | --- | --- |
-| [AZ Jobs](https://github.com/victormaitan/teste-aztecnologia) | Desafio técnico de cadastro e gerenciamento de candidatos, com autenticação e integração com API. | Vue.js, JavaScript, Vuex e Axios |
+| Cadastro e gestão de candidatos | Desafio técnico de cadastro e gerenciamento de candidatos, com autenticação e integração com API. | Vue.js, JavaScript, Vuex e Axios |
 | [Finance App](https://github.com/victormaitan/finance-app-quasar) | Estudo de uma aplicação de controle financeiro básico. | Vue.js e Quasar |
 | [Consulta CEP](https://github.com/victormaitan/consulta-cep) | Aplicativo para consultar CEPs. | Flutter e Dart |
 
