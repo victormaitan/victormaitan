@@ -1,41 +1,46 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F73900&width=435&lines=Ol%C3%A1+%F0%9F%91%8B;Me+chamo+Victor+Maitan+%F0%9F%A4%9D)](https://git.io/typing-svg)
+# Victor Maitan
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=victormaitan)
+**Engenheiro de Software · Desenvolvimento web e mobile**
 
-### 🙋‍♂️ About me
+Olá! Sou o Victor, desenvolvedor desde 2017 e bacharel em Engenharia de Software pela UNIGRAN, em Dourados/MS.
 
-Olá, sou o Victor Maitan, sou Dev desde 2017. Bacharel em Engenharia de Software, pela UNIGRAN em Dourados/MS - Brasil.
+Trabalho com aplicações web e mobile, integração de APIs e automação de processos. Meu foco é entender o problema, organizar a solução e entregar software que seja útil para quem usa e compreensível para quem mantém.
 
-Hi, I'm Victor Maitan, Dev Front-End. Bachelor in Software Engineering, by UNIGRAN in Dourados/MS - Brazil.
+[Maitan Software](https://maitansoftware.com.br) · [LinkedIn](https://www.linkedin.com/in/victormaitan/)
 
-Obs: A maior parte dos meu projetos são privados. Caso queira conhecer mais, vamos conversar 😄
+## Como trabalho
 
-### 🖥️ 👉🏻 [MEU SITE/MY SITE](https://www.victormaitan.vercel.app) 👈🏻
+- **Aplicações:** interfaces responsivas, organização do estado e integração entre frontend e backend.
+- **Integrações e automação:** conexão entre sistemas e redução de tarefas manuais.
+- **Qualidade:** responsabilidades claras, contratos bem definidos, testes e documentação que acompanha o código.
+- **Entrega:** atenção à configuração, publicação e manutenção da aplicação.
 
-<br/>
+Parte dos meus trabalhos está em repositórios privados. Para conhecer melhor minha experiência ou conversar sobre um projeto, entre em contato pelo [LinkedIn](https://www.linkedin.com/in/victormaitan/).
 
-### 👨‍🏭 Minhas Habilidades/My skills
+## Projetos públicos e estudos
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,androidstudio,apple,arduino,c,cpp,dart,debian,docker,electron,express,figma,firebase,flutter,git,github,linux,lua,md,mongodb,nodejs,notion,npm,nuxtjs,opencv,pinia,pnpm,postgres,py,raspberrypi,react,sass,supabase,ts,ubuntu,vercel,vite,vue,vuetify,yarn" />
-</div> 
+| Projeto | Proposta | Tecnologias |
+| --- | --- | --- |
+| [AZ Jobs](https://github.com/victormaitan/teste-aztecnologia) | Desafio técnico de cadastro e gerenciamento de candidatos, com autenticação e integração com API. | Vue.js, JavaScript, Vuex e Axios |
+| [Finance App](https://github.com/victormaitan/finance-app-quasar) | Estudo de uma aplicação de controle financeiro básico. | Vue.js e Quasar |
+| [Consulta CEP](https://github.com/victormaitan/consulta-cep) | Aplicativo para consultar CEPs. | Flutter e Dart |
 
-### 📫 Como entrar em contato comigo/How to contact me
-<p align="center">
-  <!--Meu Site-->
-  <a href="https://victormaitan.vercel.app"><img src="https://img.shields.io/badge/-Meu site-242424?style=for-the-badge&logo=Vercel&logoColor=04bbcc" /></a>
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/victor.maitan/" alt="Instagram">
-  <img src="https://img.shields.io/badge/-Instagram-DF0174?style=for-the-badge&logo=instagram&logoColor=white&link=https://www.instagram.com/victor.maitan/"/></a>
-  <!-- Linkedin -->
-  <a href="https://www.linkedin.com/in/victormaitan/" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/victormaitan/" /></a>
-  <!-- Github -->
-  <a href="https://github.com/victormaitan">
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white&link=https://github.com/victormaitan"/></a>
-  <!-- Youtube -->
-  <a href="https://www.youtube.com/channel/UClOrDr09cPJEhml_F-85UDA">
-  <img src="https://img.shields.io/badge/Help_Dev!-Youtube-ff0000?style=for-the-badge&logo=youtube&logoColor=white&link=https://www.youtube.com/channel/UClOrDr09cPJEhml_F-85UDA"/></a>
- </p> 
+Esses repositórios são exemplos públicos da minha trajetória e não representam todo o trabalho desenvolvido em projetos privados.
 
-<img src = "https://media.giphy.com/media/u2pmTWUi0MXjyrMaVj/giphy.gif" min-width = "400px" max-width = "400px" width = "400px" alt = "Computador"><img src = "https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" min-width = "400px" max-width = "400px" width = "400px" alt = "Computador">
+## Tecnologias
+
+| Área | Ferramentas |
+| --- | --- |
+| **Frontend** | TypeScript, JavaScript, Vue.js, Nuxt e React |
+| **Backend e automação** | Node.js, Express e Python |
+| **Mobile** | Flutter e Dart |
+| **Dados** | PostgreSQL, MongoDB e Supabase |
+| **Desenvolvimento e infraestrutura** | Git, GitHub, Docker, Linux e Vercel |
+
+## Vamos conversar
+
+Para trocar experiências, conhecer meu trabalho ou falar sobre uma oportunidade:
+
+- [LinkedIn](https://www.linkedin.com/in/victormaitan/)
+
+Outros canais: [YouTube — Help Dev!](https://www.youtube.com/channel/UClOrDr09cPJEhml_F-85UDA) · [Instagram](https://www.instagram.com/victor.maitan/)
